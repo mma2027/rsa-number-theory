@@ -36,10 +36,6 @@ def ascii_to_code(token: str) -> int:
     if t in ASCII_NAMES:
         return ASCII_NAMES[t]
 
-    # Decimal number (for arbitrary ciphertext)
-    if token.isdigit():
-        return int(token)
-
     # Single ASCII character
     if len(token) == 1:
         try:
